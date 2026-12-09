@@ -257,6 +257,53 @@
             </div>
         @endif
     </section>
+
+    <!-- ALUR KERJA, AUDIT LAPANGAN & FAQ -->
+    <section id="alurAuditSection" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12">
+        <div class="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 shadow-md border border-orange-100 dark:border-slate-800">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+                <div>
+                    <span class="font-script text-2xl text-brandPrimary block">Keamanan &amp; Transparansi</span>
+                    <h2 class="text-2xl sm:text-3xl font-black text-brandDark dark:text-white font-heading">Alur Kerja &amp; <span class="text-brandPrimary">Audit Lapangan</span></h2>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 max-w-md">
+                    Menjamin makanan sisa tetap higienis, layak konsumsi, dan terverifikasi sebelum tampil di katalog.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                <div class="bg-brandCream/70 dark:bg-slate-800/60 rounded-2xl p-5 border border-orange-100 dark:border-slate-700">
+                    <div class="w-10 h-10 rounded-xl bg-brandPrimary/15 text-brandPrimary flex items-center justify-center text-lg mb-3">
+                        <i class="fa-solid fa-clipboard-check"></i>
+                    </div>
+                    <h3 class="font-black text-base text-brandDark dark:text-white font-heading mb-1.5">1. Audit oleh Tim Operasional Developer</h3>
+                    <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                        Sebelum restoran/UMKM dapat aktif berjualan, <strong>tim operasional dari pihak developer (pengelola platform FoodShare)</strong> turun langsung ke lapangan untuk mengaudit lokasi, kebersihan dapur, dan kelayakan pangan mitra.
+                    </p>
+                </div>
+
+                <div class="bg-brandCream/70 dark:bg-slate-800/60 rounded-2xl p-5 border border-orange-100 dark:border-slate-700">
+                    <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-brandAccent flex items-center justify-center text-lg mb-3">
+                        <i class="fa-solid fa-utensils"></i>
+                    </div>
+                    <h3 class="font-black text-base text-brandDark dark:text-white font-heading mb-1.5">2. Kurasi Menu &amp; Kontrol Kualitas</h3>
+                    <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                        Mitra wajib mencantumkan jam masak, kondisi kelayakan, dan stok harian secara jujur agar pembeli mendapatkan hidangan berkualitas dengan harga hemat.
+                    </p>
+                </div>
+
+                <div class="bg-brandCream/70 dark:bg-slate-800/60 rounded-2xl p-5 border border-orange-100 dark:border-slate-700">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 flex items-center justify-center text-lg mb-3">
+                        <i class="fa-solid fa-qrcode"></i>
+                    </div>
+                    <h3 class="font-black text-base text-brandDark dark:text-white font-heading mb-1.5">3. Verifikasi QR &amp; Pengawasan Berkelanjutan</h3>
+                    <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                        Pengambilan pesanan memakai 1 QR Code unik per restoran. Jika ada laporan CS atau pelanggaran kualitas, tim pengelola dapat menonaktifkan mitra secara langsung.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
 @endsection
 
 @push('scripts')
